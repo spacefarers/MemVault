@@ -1,0 +1,26 @@
+__pycache__/
+.pytest_cache/
+.venv/
+env/
+venv/
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# Local data and state
+data/index/
+data/state/
+data/managed/
+data/parsed/
+data/thumbs/
+
+# Environment
+.env
+
